@@ -221,29 +221,9 @@ function SiteHeader({
         >
           <Search size={16} strokeWidth={2.2} />
         </a>
-        {/* Desktop: soma global compacta */}
-        <div className="hidden lg:flex items-center gap-3 text-xs text-stone-500 tabular-nums">
-          <span className="inline-flex items-center gap-1" title={`${totals.likes.toLocaleString("pt-BR")} curtidas`}>
-            <Heart size={12} className="text-rose-500" strokeWidth={2.5} fill="currentColor" />
-            <span className="text-stone-700 font-semibold">{fmtCompact(totals.likes)}</span>
-          </span>
-          <span className="inline-flex items-center gap-1" title={`${totals.copies.toLocaleString("pt-BR")} cópias`}>
-            <Copy size={12} className="text-niver-500" strokeWidth={2.5} />
-            <span className="text-stone-700 font-semibold">{fmtCompact(totals.copies)}</span>
-          </span>
-          <span className="inline-flex items-center gap-1" title={`${totals.shares.toLocaleString("pt-BR")} compartilhamentos`}>
-            <Share2 size={12} className="text-emerald-600" strokeWidth={2.5} />
-            <span className="text-stone-700 font-semibold">{fmtCompact(totals.shares)}</span>
-          </span>
-          <span className="hidden xl:inline-flex items-center gap-1 pl-3 border-l border-warm-200">
-            <strong className="text-niver-700">{totals.mensagens.toLocaleString("pt-BR")}</strong>
-            mensagens
-          </span>
-        </div>
-        {/* Mobile: contador compacto só likes (mais social) */}
-        <div className="md:hidden inline-flex items-center gap-1 text-xs bg-niver-50 text-niver-700 px-2.5 py-1 rounded-full font-medium tabular-nums">
-          <Heart size={11} className="text-rose-500" strokeWidth={2.5} fill="currentColor" />
-          {fmtCompact(totals.likes)}
+        <div className="hidden lg:flex items-center gap-1 text-xs text-stone-500 tabular-nums">
+          <strong className="text-niver-700">{totals.mensagens.toLocaleString("pt-BR")}</strong>
+          mensagens
         </div>
       </div>
     </header>

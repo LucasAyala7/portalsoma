@@ -23,7 +23,7 @@ const DEFAULT_FAQ = [
   {
     pergunta: "Como funciona a curtida?",
     resposta:
-      "Curtir uma mensagem ajuda outras pessoas a encontrarem ela. As mais curtidas viram destaques nas listagens e podem aparecer no nosso feed Trending.",
+      "Curtir uma mensagem ajuda outras pessoas a encontrarem ela.",
   },
 ];
 
