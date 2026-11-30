@@ -6,7 +6,7 @@ import { Users, CheckCircle2, Sparkles } from "lucide-react";
 export const metadata: Metadata = {
   title: "Nossa Equipe · Autores e editores do Portal Soma",
   description:
-    "Conheça os autores e editores por trás do Portal Soma. Vozes reais e personagens autorais que escrevem mensagens de aniversário com cuidado editorial.",
+    "Conheça a Equipe Editorial do Portal Soma e como as mensagens de aniversário são produzidas, revisadas e publicadas.",
   alternates: { canonical: "/equipe/" },
   openGraph: {
     title: "Nossa Equipe · Portal Soma",
@@ -76,12 +76,10 @@ export default async function EquipePage() {
             <Users size={12} /> Quem escreve
           </span>
           <h1 className="text-4xl sm:text-5xl font-display font-semibold text-niver-900 leading-tight">
-            As pessoas e personagens que escrevem com a gente
+            Quem escreve e revisa o Portal Soma
           </h1>
           <p className="mt-6 text-lg sm:text-xl text-stone-700 max-w-3xl leading-relaxed">
-            O Portal Soma é editado por uma equipe pequena mas atenta. Cada mensagem do site tem um autor
-            vinculado, e cada autor tem uma página própria onde você conhece sua voz, sua história e o
-            tipo de mensagem que ele costuma escrever.
+            O Portal Soma é editado por uma equipe pequena. As mensagens são assinadas pela Equipe Editorial, que cuida da produção, da revisão e da manutenção do acervo.
           </p>
         </div>
       </section>
@@ -91,21 +89,7 @@ export default async function EquipePage() {
         <div className="max-w-3xl mx-auto">
           <h2 className="heading-section-bar mb-6">Como nossa redação funciona</h2>
           <p className="text-stone-700 leading-relaxed mb-4">
-            Trabalhamos com dois tipos de autores: <strong>editores reais</strong>, que são pessoas de
-            verdade com nome, foto e e-mail; e <strong>autores virtuais</strong>, que são personagens
-            autorais criados pela nossa equipe · sempre identificados como tais · para dar variedade de
-            voz ao acervo. Eles representam tipos de pessoas que escrevem mensagens de aniversário no dia
-            a dia: a avó religiosa, o pastor da igreja, a tia engraçada, o irmão mais novo.
-          </p>
-          <p className="text-stone-700 leading-relaxed mb-4">
-            Ao escrever como esses personagens, ampliamos o leque de estilos disponíveis no site sem
-            perder a coerência editorial. Toda mensagem · seja escrita por humano ou assinada por
-            personagem virtual · passa pela mesma régua: precisa ser correta no português, respeitosa,
-            original e emocionalmente verdadeira pro contexto que se propõe.
-          </p>
-          <p className="text-stone-700 leading-relaxed">
-            A distinção entre real e personagem é declarada na página de cada autor e abaixo. Não
-            escondemos isso de ninguém · transparência editorial é parte do nosso compromisso com você.
+            As mensagens são produzidas com apoio de ferramentas de inteligência artificial e revisadas por um editor humano antes de irem ao ar: português, adequação ao destinatário, tom e, quando há citação bíblica, conferência da referência. Não atribuímos mensagens a pessoas inventadas. A responsabilidade editorial é da Equipe Editorial e de Lucas Ayala, fundador do portal.
           </p>
         </div>
       </section>

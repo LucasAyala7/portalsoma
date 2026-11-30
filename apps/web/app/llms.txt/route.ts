@@ -38,7 +38,7 @@ export async function GET() {
 
 > Curadoria editorial brasileira de mensagens de aniversário. ${totalMsgs.toLocaleString("pt-BR")} mensagens curadas em ${totalCats} categorias · organizadas por destinatário (mãe, pai, amiga, marido…), ocasião (15 anos, bodas, póstuma…), tom (bíblica, romântica, engraçada…) e canal (status, WhatsApp).
 
-Cada mensagem traz autoria declarada · autores humanos e personas editoriais com voz própria. Conteúdo em português brasileiro, atualização contínua semanal.
+Cada mensagem traz assinatura da Equipe Editorial, com apoio de IA e revisão humana. Conteúdo em português brasileiro, atualização contínua semanal.
 
 ## Site
 - URL: ${SITE_URL}
@@ -48,7 +48,7 @@ Cada mensagem traz autoria declarada · autores humanos e personas editoriais co
 ## Estrutura principal
 - [/](${SITE_URL}/) · home com mensagens em destaque
 - [/mensagem-de-aniversario/](${SITE_URL}/mensagem-de-aniversario/) · índice completo de categorias
-- [/autor/](${SITE_URL}/autor/) · autores e personas editoriais
+- [/autor/](${SITE_URL}/autor/) · Equipe Editorial
 - [/blog/](${SITE_URL}/blog/) · artigos editoriais sobre aniversário, etiqueta e celebrações
 - [/buscar/](${SITE_URL}/buscar/) · busca por palavra-chave
 
@@ -57,7 +57,7 @@ ${topClusters
   .map((c) => `- [${c.nome}](${SITE_URL}/${c.nicho.slug}/${c.slug}/) · mensagens de aniversário ${c.nome.toLowerCase()}`)
   .join("\n")}
 
-## Mensagens mais curtidas
+## Mensagens em destaque
 ${topMensagens
   .map(
     (m) =>

@@ -62,30 +62,6 @@ export function MessageCardListItem({ mensagem, nichoSlug }: Props) {
           <h3 itemProp="headline" className="font-display text-base sm:text-lg text-niver-800 leading-tight line-clamp-2 group-hover:text-niver-900 transition-colors min-w-0">
             {mensagem.titulo}
           </h3>
-          <div className="shrink-0 flex items-center gap-1.5 text-[11px] text-stone-500 tabular-nums">
-            <span
-              itemProp="interactionStatistic"
-              itemScope
-              itemType="https://schema.org/InteractionCounter"
-              className="inline-flex items-center gap-0.5"
-              title="curtidas"
-            >
-              <meta itemProp="interactionType" content="https://schema.org/LikeAction" />
-              <Heart size={10} strokeWidth={2.4} className="text-rose-500" fill={mensagem.likes > 0 ? "currentColor" : "none"} />
-              <strong itemProp="userInteractionCount" className="text-stone-700">{mensagem.likes.toLocaleString("pt-BR")}</strong>
-            </span>
-            <span
-              itemProp="interactionStatistic"
-              itemScope
-              itemType="https://schema.org/InteractionCounter"
-              className="inline-flex items-center gap-0.5"
-              title="cópias"
-            >
-              <meta itemProp="interactionType" content="https://schema.org/WriteAction" />
-              <Copy size={10} strokeWidth={2.4} className="text-niver-500" />
-              <strong itemProp="userInteractionCount" className="text-stone-700">{mensagem.copies.toLocaleString("pt-BR")}</strong>
-            </span>
-          </div>
         </div>
         <p itemProp="description" className="mt-1 text-sm text-stone-600 line-clamp-2 leading-snug break-words">
           {snippet}

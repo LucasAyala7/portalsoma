@@ -103,42 +103,6 @@ export function MessageCardRich({ mensagem, nichoSlug, destacada, badge, noArtic
               />
             </span>
           </div>
-          {/* Counts canto sup direito (mobile + desktop) */}
-          <div className="flex shrink-0 items-center gap-2 sm:gap-2.5 text-[11px] sm:text-xs text-stone-500 tabular-nums">
-            <span
-              itemProp="interactionStatistic"
-              itemScope
-              itemType="https://schema.org/InteractionCounter"
-              className="inline-flex items-center gap-1"
-              title="curtidas"
-            >
-              <meta itemProp="interactionType" content="https://schema.org/LikeAction" />
-              <Heart size={11} strokeWidth={2.4} className="text-rose-500" fill={mensagem.likes > 0 ? "currentColor" : "none"} />
-              <strong itemProp="userInteractionCount" className="text-stone-700">{mensagem.likes.toLocaleString("pt-BR")}</strong>
-            </span>
-            <span
-              itemProp="interactionStatistic"
-              itemScope
-              itemType="https://schema.org/InteractionCounter"
-              className="inline-flex items-center gap-1"
-              title="cópias"
-            >
-              <meta itemProp="interactionType" content="https://schema.org/WriteAction" />
-              <Copy size={11} strokeWidth={2.4} className="text-niver-500" />
-              <strong itemProp="userInteractionCount" className="text-stone-700">{mensagem.copies.toLocaleString("pt-BR")}</strong>
-            </span>
-            <span
-              itemProp="interactionStatistic"
-              itemScope
-              itemType="https://schema.org/InteractionCounter"
-              className="hidden sm:inline-flex items-center gap-1 text-stone-400"
-              title="visualizações"
-            >
-              <meta itemProp="interactionType" content="https://schema.org/ReadAction" />
-              <Eye size={11} strokeWidth={2.4} />
-              <span itemProp="userInteractionCount">{mensagem.visualizacoes.toLocaleString("pt-BR")}</span>
-            </span>
-          </div>
         </div>
 
         <p itemProp="articleBody" className="text-stone-800 leading-relaxed whitespace-pre-line text-[15px] break-words">

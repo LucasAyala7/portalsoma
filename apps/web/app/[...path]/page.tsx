@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { isSingleIndexable } from "@/lib/indexable";
 import { notFound } from "next/navigation";
 import { prisma } from "@nivertotal/db";
 import { MessageCardRich } from "@/components/message-card-rich";
@@ -320,6 +321,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       // Fallback pro hero estático se a rota /api/og falhar.
       const ogDynamic = `https://www.portalsoma.com.br/api/og?id=${m.id}`;
       return {
+        robots: isSingleIndexable(m.slug) ? { index: true, follow: true } : { index: false, follow: true },
         title: m.titulo,
         description: m.resumo ?? m.conteudo.slice(0, 155),
         alternates: { canonical: url },
@@ -598,10 +600,6 @@ async function NichoHub({ data }: { data: NichoData }) {
             <CounterBoard
               items={[
                 { icon: BookOpen, label: "mensagens", value: totalMsgs, highlight: true },
-                { icon: Heart, label: "curtidas", value: totalLikes },
-                { icon: Copy, label: "cópias", value: totalCopies },
-                { icon: Share2, label: "compartilhamentos", value: totalShares },
-                { icon: Eye, label: "visualizações", value: totalViews },
               ]}
             />
           </div>
@@ -625,7 +623,7 @@ async function NichoHub({ data }: { data: NichoData }) {
                 <div>
                   <h2 className="heading-section-bar text-niver-800">Mensagens em destaque</h2>
                   <p className="text-sm text-stone-500 mt-1">
-                    As mais curtidas e copiadas entre as {totalMsgs.toLocaleString("pt-BR")} mensagens do portal
+                    Seleção entre as {totalMsgs.toLocaleString("pt-BR")} mensagens do portal
                   </p>
                 </div>
                 <Flame size={28} className="text-orange-500" strokeWidth={2} />
@@ -940,10 +938,6 @@ async function ClusterPage({ nicho, cluster }: { nicho: NichoData; cluster: Clus
             <CounterBoard
               items={[
                 { icon: BookOpen, label: "mensagens", value: totalMensagens, highlight: true },
-                { icon: Heart, label: "curtidas", value: agg._sum.likes ?? 0 },
-                { icon: Copy, label: "cópias", value: agg._sum.copies ?? 0 },
-                { icon: Share2, label: "compartilhamentos", value: agg._sum.shares ?? 0 },
-                { icon: Eye, label: "visualizações", value: agg._sum.visualizacoes ?? 0 },
               ]}
             />
           </div>
@@ -1342,9 +1336,6 @@ async function ComplementoPage({
             <CounterBoard
               items={[
                 { icon: Heart, label: "mensagens", value: agg._count.id, highlight: true },
-                { icon: Copy, label: "cópias", value: agg._sum.copies ?? 0 },
-                { icon: Share2, label: "compartilhamentos", value: agg._sum.shares ?? 0 },
-                { icon: Eye, label: "visualizações", value: agg._sum.visualizacoes ?? 0 },
               ]}
             />
           </div>

@@ -69,26 +69,6 @@ export function MessageCardCompact({ mensagem, nichoSlug, index = 0, showActions
               </div>
               {/* Counts canto sup direito */}
               <div className="flex shrink-0 items-center gap-2 text-[11px] text-stone-500 tabular-nums">
-                <span
-                  itemProp="interactionStatistic"
-                  itemScope
-                  itemType="https://schema.org/InteractionCounter"
-                  className="inline-flex items-center gap-0.5"
-                >
-                  <meta itemProp="interactionType" content="https://schema.org/LikeAction" />
-                  <Heart size={10} className="text-rose-500" strokeWidth={2.4} fill={mensagem.likes > 0 ? "currentColor" : "none"} />
-                  <strong itemProp="userInteractionCount" className="text-stone-700">{mensagem.likes.toLocaleString("pt-BR")}</strong>
-                </span>
-                <span
-                  itemProp="interactionStatistic"
-                  itemScope
-                  itemType="https://schema.org/InteractionCounter"
-                  className="inline-flex items-center gap-0.5"
-                >
-                  <meta itemProp="interactionType" content="https://schema.org/WriteAction" />
-                  <Copy size={10} className="text-niver-500" strokeWidth={2.4} />
-                  <strong itemProp="userInteractionCount" className="text-stone-700">{mensagem.copies.toLocaleString("pt-BR")}</strong>
-                </span>
               </div>
             </div>
             <p itemProp="articleBody" className="text-stone-800 leading-relaxed line-clamp-3 text-[15px] break-words">

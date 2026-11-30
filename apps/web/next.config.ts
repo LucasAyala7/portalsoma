@@ -37,6 +37,14 @@ const config: NextConfig = {
       },
     ];
   },
+  // Autores-persona descontinuados: tudo assinado pela Equipe Editorial.
+  async redirects() {
+    const personas = ["padre-henrique","vo-lurdes","profa-beatriz","pastor-antonio","coach-rafael","marcos-pai","julia-poeta","tia-fatima"];
+    return [
+      { source: "/autor", destination: "/equipe/", permanent: true },
+      ...personas.map((p) => ({ source: `/autor/${p}`, destination: "/equipe/", permanent: true })),
+    ];
+  },
   // Cache CDN agressivo — todas as páginas HTML cacheadas 1 dia em edge CF,
   // 7 dias de stale-while-revalidate (CF serve stale enquanto refetcha do origin).
   // API routes mantêm no-store via export individuais.

@@ -62,15 +62,6 @@ export function MessageCard({ mensagem, nichoSlug, showImage = false }: Props) {
         <p itemProp="articleBody" className="mt-3 text-stone-800 leading-relaxed whitespace-pre-line">
           {mensagem.conteudo}
         </p>
-        <span
-          itemProp="interactionStatistic"
-          itemScope
-          itemType="https://schema.org/InteractionCounter"
-          className="hidden"
-        >
-          <meta itemProp="interactionType" content="https://schema.org/LikeAction" />
-          <meta itemProp="userInteractionCount" content={String(mensagem.likes)} />
-        </span>
 
         <div className="mt-5 flex items-center gap-1.5 flex-wrap border-t border-stone-100 pt-4">
           <CopyButton text={mensagem.conteudo} mensagemId={mensagem.id} />

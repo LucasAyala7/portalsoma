@@ -1,4 +1,5 @@
 import { prisma } from "@nivertotal/db";
+import { isSingleIndexable } from "../../../lib/indexable";
 import {
   MAX_URLS_PER_SITEMAP,
   SITEMAP_HEADERS,
@@ -58,7 +59,9 @@ export async function GET(
     return new Response("Sitemap page not found", { status: 404 });
   }
 
-  const urls: SitemapUrl[] = mensagens.map((m) => ({
+  const urls: SitemapUrl[] = mensagens
+    .filter((m) => isSingleIndexable(m.slug))
+    .map((m) => ({
     loc: `${SITE_URL}/${m.cluster.nicho.slug}/${m.cluster.slug}/${m.slug}/`,
     // Usa publicadoEm em vez de atualizadoEm pra Google não ver "fresh" sem conteúdo novo.
     lastmod: m.publicadoEm ?? m.atualizadoEm,

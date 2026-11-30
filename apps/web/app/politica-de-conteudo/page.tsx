@@ -106,20 +106,18 @@ export default function ConteudoPage() {
               de mensagens a produzir.
             </li>
             <li>
-              <strong>Escolha do autor.</strong> Cada cluster tem afinidade com determinados autores
-              (a Vó Lurdes escreve evangélicas; o Pastor Antônio, bíblicas; a Tia Fátima, descontraídas).
+              <strong>Escolha do tom.</strong> Cada cluster tem um tom adequado (evangélica, bíblica, descontraída, formal), definido no briefing.
             </li>
             <li>
               <strong>Rascunho.</strong> O rascunho pode partir de uma redação humana ou de um
-              draft assistido por IA, sempre alinhado à voz do autor.
+              draft assistido por IA, sempre alinhado ao tom da categoria.
             </li>
             <li>
               <strong>Revisão editorial.</strong> Um editor humano lê a mensagem com checklist:
               ortografia, fato (se há citação bíblica, conferimos a referência), encaixe ao destinatário, tom.
             </li>
             <li>
-              <strong>Atribuição.</strong> A mensagem é vinculada ao autor identificado (real ou
-              personagem) e à categoria correta.
+              <strong>Atribuição.</strong> A mensagem é assinada pela Equipe Editorial e vinculada à categoria correta.
             </li>
             <li>
               <strong>Publicação.</strong> Vai ao ar com a data de publicação registrada e fica
@@ -139,16 +137,14 @@ export default function ConteudoPage() {
           <ul className="text-stone-700 leading-relaxed space-y-2">
             <li>
               <strong>Drafts iniciais.</strong> Em parte dos casos, o primeiro rascunho de uma
-              mensagem é gerado por IA com um prompt detalhado que reflete a voz do autor virtual
-              correspondente.
+              mensagem é gerado por IA com um prompt detalhado que reflete o tom da categoria.
             </li>
             <li>
               <strong>Pesquisa.</strong> A IA também ajuda a localizar referências bíblicas adequadas
               a um tema, sugestões de versículos, sinônimos.
             </li>
             <li>
-              <strong>Imagens.</strong> Algumas ilustrações do site (cards, capas, fotos de autores
-              virtuais) são geradas por modelos de imagem, sempre identificadas como tais quando
+              <strong>Imagens.</strong> Algumas ilustrações do site (cards e capas) são geradas por modelos de imagem, sempre identificadas como tais quando
               relevante.
             </li>
           </ul>
@@ -158,14 +154,10 @@ export default function ConteudoPage() {
             sempre da nossa equipe humana.
           </p>
 
-          <h2 className="heading-section-bar mt-10 mb-4">4. Autores virtuais</h2>
+          <h2 className="heading-section-bar mt-10 mb-4">4. Autoria</h2>
           <p className="text-stone-700 leading-relaxed">
-            Trabalhamos com um pequeno elenco de personagens autorais · Vó Lurdes, Pastor Antônio,
-            Padre Henrique, Júlia Marques, Marcos Almeida, Tia Fátima, Profa. Beatriz Coelho, Rafael
-            Andrade. Cada um tem uma voz definida (faixa etária aproximada, contexto, religião quando
-            aplicável, estilo de escrita) e produz mensagens dentro do seu repertório. A página de cada
-            um esclarece quem é. Não escondemos do leitor que são personagens, e não pretendemos passá-los
-            por pessoas reais.
+            As mensagens são assinadas pela Equipe Editorial do Portal Soma. Não usamos autores
+            fictícios nem atribuímos textos a pessoas inexistentes.
           </p>
 
           <h2 className="heading-section-bar mt-10 mb-4">5. Fontes consultadas</h2>

@@ -263,28 +263,6 @@ export function articleListItemSchema(m: ArticleListEntry) {
         name: SITE_NAME,
         url: SITE_URL,
       },
-      interactionStatistic: [
-        {
-          "@type": "InteractionCounter",
-          interactionType: { "@type": "LikeAction" },
-          userInteractionCount: m.likes,
-        },
-        {
-          "@type": "InteractionCounter",
-          interactionType: { "@type": "WriteAction" },
-          userInteractionCount: m.copies,
-        },
-        {
-          "@type": "InteractionCounter",
-          interactionType: { "@type": "ShareAction" },
-          userInteractionCount: m.shares,
-        },
-        {
-          "@type": "InteractionCounter",
-          interactionType: { "@type": "ReadAction" },
-          userInteractionCount: m.visualizacoes,
-        },
-      ],
     },
   };
 }
@@ -344,28 +322,6 @@ export function blogPostListItemSchema(p: BlogPostListEntry) {
         name: SITE_NAME,
         url: SITE_URL,
       },
-      interactionStatistic: [
-        {
-          "@type": "InteractionCounter",
-          interactionType: { "@type": "LikeAction" },
-          userInteractionCount: p.likes,
-        },
-        {
-          "@type": "InteractionCounter",
-          interactionType: { "@type": "ShareAction" },
-          userInteractionCount: p.shares,
-        },
-        {
-          "@type": "InteractionCounter",
-          interactionType: { "@type": "ReadAction" },
-          userInteractionCount: p.visualizacoes,
-        },
-        {
-          "@type": "InteractionCounter",
-          interactionType: { "@type": "WriteAction" },
-          userInteractionCount: p.copies,
-        },
-      ],
     },
   };
 }
@@ -404,28 +360,6 @@ export function creativeWorkWithInteractionSchema(m: CreativeWorkWithInteraction
       image: m.autorFotoUrl ?? undefined,
       sameAs: sameAs.length > 0 ? sameAs : undefined,
     },
-    interactionStatistic: [
-      {
-        "@type": "InteractionCounter",
-        interactionType: { "@type": "LikeAction" },
-        userInteractionCount: m.likes,
-      },
-      {
-        "@type": "InteractionCounter",
-        interactionType: { "@type": "WriteAction" },
-        userInteractionCount: m.copies,
-      },
-      {
-        "@type": "InteractionCounter",
-        interactionType: { "@type": "ShareAction" },
-        userInteractionCount: m.shares,
-      },
-      {
-        "@type": "InteractionCounter",
-        interactionType: { "@type": "ReadAction" },
-        userInteractionCount: m.visualizacoes,
-      },
-    ],
   };
 }
 

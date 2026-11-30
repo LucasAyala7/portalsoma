@@ -323,24 +323,11 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 2. TICKER */}
-      <Ticker
-        totalMensagens={totals.mensagens}
-        totalLikes={totals.likes}
-        totalShares={totals.shares}
-        totalCopies={totals.copies}
-        totalViews={totals.views}
-      />
-
       {/* 3. COUNTER BOARD */}
       <section className="container-niver py-12">
         <CounterBoard
           items={[
             { icon: BookOpen, label: "mensagens", value: totals.mensagens, highlight: true },
-            { icon: Heart, label: "curtidas", value: totals.likes },
-            { icon: Copy, label: "cópias", value: totals.copies },
-            { icon: Share2, label: "compartilhamentos", value: totals.shares },
-            { icon: Eye, label: "visualizações", value: totals.views },
           ]}
         />
       </section>
@@ -428,7 +415,7 @@ export default async function Home() {
                 ))}
               </div>
               <aside className="space-y-4">
-                <TopAuthorsWidget
+                {data.autores.length > 0 && (<TopAuthorsWidget
                   autores={data.autores
                     .map((a) => ({
                       slug: a.slug,
@@ -438,7 +425,7 @@ export default async function Home() {
                       totalLikes: a.mensagens.reduce((s, m) => s + m.likes, 0),
                     }))
                     .sort((a, b) => b.totalLikes - a.totalLikes)}
-                />
+                />)}
                 <NewsletterMini />
               </aside>
             </div>

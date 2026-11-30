@@ -84,8 +84,7 @@ export default function ImprensaPage() {
             O Portal Soma é um site brasileiro dedicado a publicar mensagens de aniversário em português
             organizadas por destinatário (mãe, pai, amiga, filho, namorado), ocasião (aniversário de 15
             anos, 60 anos, batismo) e tom (evangélica, engraçada, curta, bíblica). Toda mensagem
-            publicada passa por curadoria editorial e é assinada por um autor · humano ou personagem
-            virtual claramente identificado como tal. O site oferece ferramentas práticas como cópia em
+            publicada passa por curadoria editorial e é assinada pela Equipe Editorial. O site oferece ferramentas práticas como cópia em
             um clique e compartilhamento direto pro WhatsApp. É mantido pela Agência Vencedores
             Digitais (CNPJ 34.600.484/0001-21), com sede em Bacabal, no Maranhão, e foi fundado em
             abril de 2026 por Lucas Ayala.
@@ -101,12 +100,7 @@ export default function ImprensaPage() {
               cuidado editorialmente, em português brasileiro, com curadoria humana.
             </p>
             <p>
-              <strong>Como funcionamos.</strong> Nossa equipe combina editores reais com um pequeno
-              elenco de autores virtuais · personagens autorais com vozes definidas, sempre
-              identificados como tais · pra dar variedade de estilo ao acervo. Cada mensagem é vinculada
-              ao seu autor, passa por revisão antes de ser publicada e fica acessível por filtros
-              intuitivos. Oferecemos também recursos como cópia em um clique, compartilhamento direto no
-              WhatsApp e personagens identificados pra que o leitor saiba quem escreveu o quê.
+              <strong>Como funcionamos.</strong> As mensagens são produzidas com apoio de inteligência artificial e revisadas por editor humano antes da publicação, assinadas pela Equipe Editorial e acessíveis por filtros intuitivos. Oferecemos também recursos como cópia em um clique e compartilhamento direto no WhatsApp.
             </p>
             <p>
               <strong>Por que importa.</strong> Acreditamos que uma mensagem de aniversário bem escrita

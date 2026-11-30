@@ -75,7 +75,7 @@ export function LikeButton({ mensagemId, initialCount = 0 }: Props) {
         className={liked ? "fill-rose-500 text-rose-500" : ""}
         strokeWidth={2}
       />
-      {count > 0 && <span className="tabular-nums">{count}</span>}
+      
     </button>
   );
 }
